@@ -4,3 +4,8 @@ title: NESC 3505 Neural Data Science
 description: Official site for the course offered by the Department of Psychology & Neuroscience, Dalhousie University.
 # Google Analytics
 google_analytics: G-4LPX77N458
+
+# Keep Claude Code context files off the published site
+exclude:
+  - CLAUDE.md
+  - CLAUDE.local.md
