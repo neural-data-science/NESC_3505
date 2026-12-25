@@ -2,12 +2,12 @@
 ## NESC 3505: Neural Data Science
 *Cross-Listed as PSYO 3505*
 
-### Fall 2025-26
-Mondays: 14:35 pm - 16:25 pm <br>
-September 2 – December 3, 2025 <br>
-Location: Killam Library 4106
+### Winter 2026-27
+Mondays: 9:35 am - 11:25 am <br>
+January 11 – April 13, 2027 <br>
+Location: Killam Library 4106 (Studley Campus)
 
-#### version 0.1 2025-08-11
+#### version 0.1 2026-12-24
 
 ### Instructor
 Saisha Rankaduwa ([saisha@dal.ca](mailto:saisha@dal.ca))
@@ -78,7 +78,6 @@ Wing, J. M. (2019). The data life cycle. *Harvard Data Science Review*. https://
 - Perform exploratory data analysis using graphical and basic statistical operations
 - Perform basic signal processing on data, such as filtering in temporal and spatial dimensions
 - Build and run data processing pipelines on various types of neuroscientific data, including single unit recordings, time series, and 2D/3D/4D images
-- Understand basic concepts and common tools used in machine learning, including deep neural networks
 - Extend your skills using online resources
 
 ## Soft Skills
@@ -88,8 +87,6 @@ Wing, J. M. (2019). The data life cycle. *Harvard Data Science Review*. https://
 - Manage projects: manage time and human resources effectively to achieve specific objectives on a stated timeline
 - Peer-review the work of other team members
 - Teach others skills and solutions you discover, and communicate your approach to discovering these
-- Articulate your strengths and weaknesses as a data scientist working in a team, and identify ways to improve your abilities
-- Demonstrate skills you have developed using a portfolio of work, to potential supervisors/employers
 - Use, and communicate the value of, open and reproducible code and data
 
 # Course Format
